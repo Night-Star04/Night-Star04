@@ -25,7 +25,7 @@
 <details><summary><h2>📊 My Dev Metrics</h2></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C298%20hrs%2031%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C298%20hrs%2040%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-158%20hrs%2047%20mins-blue?style=flat)
 
@@ -70,28 +70,29 @@ Sunday                   1544 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    1 hr 57 mins        ██████████████░░░░░░░░░░░   56.07 % 
-TypeScript               1 hr 17 mins        █████████░░░░░░░░░░░░░░░░   36.87 % 
-Bash                     11 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.55 % 
-Markdown                 3 mins              ░░░░░░░░░░░░░░░░░░░░░░░░░   01.51 % 
+Other                    1 hr 57 mins        █████████████░░░░░░░░░░░░   53.56 % 
+TypeScript               1 hr 17 mins        █████████░░░░░░░░░░░░░░░░   35.20 % 
+Bash                     12 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+JavaScript               5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.65 % 
+Markdown                 5 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.48 % 
 
 🔥 Editors: 
-Word                     1 hr 57 mins        ██████████████░░░░░░░░░░░   55.82 % 
-VS Code                  1 hr 31 mins        ███████████░░░░░░░░░░░░░░   43.12 % 
-Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.61 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.45 % 
+Word                     1 hr 57 mins        █████████████░░░░░░░░░░░░   53.31 % 
+VS Code                  1 hr 41 mins        ███████████░░░░░░░░░░░░░░   45.68 % 
+Codex Vscode             1 min               ░░░░░░░░░░░░░░░░░░░░░░░░░   00.58 % 
+Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.43 % 
 
 💻 Operating System: 
-Windows                  1 hr 57 mins        ██████████████░░░░░░░░░░░   56.07 % 
-WSL                      1 hr 32 mins        ███████████░░░░░░░░░░░░░░   43.93 % 
+Windows                  1 hr 57 mins        █████████████░░░░░░░░░░░░   53.54 % 
+WSL                      1 hr 42 mins        ████████████░░░░░░░░░░░░░   46.46 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 11 mins (5.6%)
+⏱ AI Coding Time: 11 mins (5.35%)
 
-✍️ 0 lines written by AI, 133 lines written by hand (0.0% AI-written)
+✍️ 0 lines written by AI, 138 lines written by hand (0.0% AI-written)
 
 🔤 71,504 Input Tokens, 6,550 Output Tokens
 
@@ -109,7 +110,7 @@ GPT                      0 lines             ░░░░░░░░░░░�
 ```
 
 
- Last Updated on 28/11/2026 00:02:36 UTC
+ Last Updated on 28/11/2026 22:31:38 UTC
 <!--END_SECTION:waka-->
 </details>
 
