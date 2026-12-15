@@ -33,7 +33,7 @@
 
 **🐱 My GitHub Data** 
 
-> 📦 220.4 kB Used in GitHub's Storage 
+> 📦 220.7 kB Used in GitHub's Storage 
  > 
 > 🏆 319 Contributions in the Year 2026
  > 
@@ -46,21 +46,21 @@
 **I'm an Early 🐤** 
 
 ```text
-🌞 Morning                2417 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.07 % 
-🌆 Daytime                7917 commits        ███████████░░░░░░░░░░░░░░   42.81 % 
-🌃 Evening                5959 commits        ████████░░░░░░░░░░░░░░░░░   32.22 % 
-🌙 Night                  2201 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.90 % 
+🌞 Morning                2457 commits        ███░░░░░░░░░░░░░░░░░░░░░░   13.13 % 
+🌆 Daytime                7973 commits        ███████████░░░░░░░░░░░░░░   42.60 % 
+🌃 Evening                6083 commits        ████████░░░░░░░░░░░░░░░░░   32.50 % 
+🌙 Night                  2205 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.78 % 
 ```
 📅 **I'm Most Productive on Monday** 
 
 ```text
-Monday                   3322 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.96 % 
-Tuesday                  2874 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.54 % 
-Wednesday                2887 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.61 % 
-Thursday                 2669 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
-Friday                   3040 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.44 % 
-Saturday                 2061 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.14 % 
-Sunday                   1641 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.87 % 
+Monday                   3354 commits        ████░░░░░░░░░░░░░░░░░░░░░   17.92 % 
+Tuesday                  2906 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.53 % 
+Wednesday                2915 commits        ████░░░░░░░░░░░░░░░░░░░░░   15.57 % 
+Thursday                 2701 commits        ████░░░░░░░░░░░░░░░░░░░░░   14.43 % 
+Friday                   3072 commits        ████░░░░░░░░░░░░░░░░░░░░░   16.41 % 
+Saturday                 2097 commits        ███░░░░░░░░░░░░░░░░░░░░░░   11.20 % 
+Sunday                   1673 commits        ██░░░░░░░░░░░░░░░░░░░░░░░   08.94 % 
 ```
 
 
@@ -70,50 +70,50 @@ Sunday                   1641 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    8 hrs 20 mins       █████████████░░░░░░░░░░░░   51.25 % 
-JavaScript               2 hrs 30 mins       ████░░░░░░░░░░░░░░░░░░░░░   15.41 % 
-Markdown                 2 hrs               ███░░░░░░░░░░░░░░░░░░░░░░   12.36 % 
-TypeScript               1 hr 26 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   08.85 % 
-YAML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.62 % 
+Other                    8 hrs 5 mins        ███████████████░░░░░░░░░░   60.79 % 
+Markdown                 1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
+JavaScript               1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
+YAML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+TOML                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
 
 🔥 Editors: 
-Word                     8 hrs 2 mins        ████████████░░░░░░░░░░░░░   49.38 % 
-VS Code                  5 hrs 13 mins       ████████░░░░░░░░░░░░░░░░░   32.13 % 
-OpenCode                 1 hr 42 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.48 % 
-Opencode Cli             55 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.64 % 
-PowerPoint               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.55 % 
+Word                     7 hrs 47 mins       ███████████████░░░░░░░░░░   58.54 % 
+VS Code                  3 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
+OpenCode                 1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
+Opencode Cli             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
+PowerPoint               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
 
 💻 Operating System: 
-Windows                  10 hrs 9 mins       ████████████████░░░░░░░░░   62.43 % 
-WSL                      6 hrs 7 mins        █████████░░░░░░░░░░░░░░░░   37.57 % 
+Windows                  9 hrs 54 mins       ███████████████████░░░░░░   74.51 % 
+WSL                      3 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 4 hrs 42 mins (28.92%)
+⏱ AI Coding Time: 3 hrs 43 mins (28.05%)
 
-✍️ 699 lines written by AI, 2,548 lines written by hand (21.53% AI-written)
+✍️ 553 lines written by AI, 2,424 lines written by hand (18.58% AI-written)
 
-🔤 6,754,065 Input Tokens, 130,509 Output Tokens
+🔤 4,552,837 Input Tokens, 105,541 Output Tokens
 
-💵 $16.97 Estimated AI Cost This Week
+💵 $11.89 Estimated AI Cost This Week
 
-🧠 22 AI Sessions, 53 AI Prompts
+🧠 16 AI Sessions, 38 AI Prompts
 
 Opencode-Cli             314 lines           ████████████████░░░░░░░░░   64.34 % 
 Opencode-Desktop         148 lines           ████████░░░░░░░░░░░░░░░░░   30.33 % 
 GPT                      26 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 21.53% of written lines came from AI
-📝 Concise Prompter — average 199 characters per prompt
+🧑‍💻 Mostly Hands-On — 18.58% of written lines came from AI
+📝 Concise Prompter — average 230 characters per prompt
 🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 86.49% of changed lines were hand-edited
+🔍 Hands-On Reviewer — 88.46% of changed lines were hand-edited
 ```
 
 
- Last Updated on 14/12/2026 06:17:44 UTC
+ Last Updated on 15/12/2026 12:37:26 UTC
 <!--END_SECTION:waka-->
 </details>
 
