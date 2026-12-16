@@ -70,50 +70,50 @@ Sunday                   1673 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    8 hrs 5 mins        ███████████████░░░░░░░░░░   60.79 % 
-Markdown                 1 hr 40 mins        ███░░░░░░░░░░░░░░░░░░░░░░   12.55 % 
-JavaScript               1 hr 32 mins        ███░░░░░░░░░░░░░░░░░░░░░░   11.64 % 
-YAML                     35 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
-TOML                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.72 % 
+Other                    7 hrs 52 mins       █████████████████░░░░░░░░   67.75 % 
+JavaScript               1 hr 10 mins        ███░░░░░░░░░░░░░░░░░░░░░░   10.14 % 
+Markdown                 54 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.78 % 
+YAML                     32 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.67 % 
+TOML                     29 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.26 % 
 
 🔥 Editors: 
-Word                     7 hrs 47 mins       ███████████████░░░░░░░░░░   58.54 % 
-VS Code                  3 hrs 13 mins       ██████░░░░░░░░░░░░░░░░░░░   24.30 % 
-OpenCode                 1 hr 16 mins        ██░░░░░░░░░░░░░░░░░░░░░░░   09.63 % 
-Opencode Cli             36 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.62 % 
-PowerPoint               15 mins             ░░░░░░░░░░░░░░░░░░░░░░░░░   01.90 % 
+Word                     7 hrs 35 mins       ████████████████░░░░░░░░░   65.34 % 
+VS Code                  2 hrs 18 mins       █████░░░░░░░░░░░░░░░░░░░░   19.92 % 
+OpenCode                 1 hr 2 mins         ██░░░░░░░░░░░░░░░░░░░░░░░   09.00 % 
+Opencode Cli             16 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.41 % 
+PowerPoint               15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   02.18 % 
 
 💻 Operating System: 
-Windows                  9 hrs 54 mins       ███████████████████░░░░░░   74.51 % 
-WSL                      3 hrs 23 mins       ██████░░░░░░░░░░░░░░░░░░░   25.49 % 
+Windows                  9 hrs 43 mins       █████████████████████░░░░   83.61 % 
+WSL                      1 hr 54 mins        ████░░░░░░░░░░░░░░░░░░░░░   16.39 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 3 hrs 43 mins (28.05%)
+⏱ AI Coding Time: 2 hrs 36 mins (22.49%)
 
-✍️ 553 lines written by AI, 2,424 lines written by hand (18.58% AI-written)
+✍️ 252 lines written by AI, 2,395 lines written by hand (9.52% AI-written)
 
-🔤 4,552,837 Input Tokens, 105,541 Output Tokens
+🔤 1,737,572 Input Tokens, 57,898 Output Tokens
 
-💵 $11.89 Estimated AI Cost This Week
+💵 $10.46 Estimated AI Cost This Week
 
-🧠 16 AI Sessions, 38 AI Prompts
+🧠 7 AI Sessions, 25 AI Prompts
 
-Opencode-Cli             314 lines           ████████████████░░░░░░░░░   64.34 % 
-Opencode-Desktop         148 lines           ████████░░░░░░░░░░░░░░░░░   30.33 % 
-GPT                      26 lines            █░░░░░░░░░░░░░░░░░░░░░░░░   05.33 % 
+Opencode-Desktop         148 lines           ████████████░░░░░░░░░░░░░   46.39 % 
+Opencode-Cli             145 lines           ███████████░░░░░░░░░░░░░░   45.45 % 
+GPT                      26 lines            ██░░░░░░░░░░░░░░░░░░░░░░░   08.15 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 18.58% of written lines came from AI
-📝 Concise Prompter — average 230 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 88.46% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 9.52% of written lines came from AI
+📝 Concise Prompter — average 233 characters per prompt
+🔁 Iterative Prompter — average 4 prompts per session
+🔍 Hands-On Reviewer — 94.32% of changed lines were hand-edited
 ```
 
 
- Last Updated on 15/12/2026 12:37:26 UTC
+ Last Updated on 16/12/2026 07:43:54 UTC
 <!--END_SECTION:waka-->
 </details>
 
