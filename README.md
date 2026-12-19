@@ -25,9 +25,9 @@
 <details><summary><h2>📊 My Dev Metrics</h2></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C309%20hrs%2020%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C312%20hrs%2029%20mins-blue?style=flat)
 
-![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-164%20hrs%2032%20mins-blue?style=flat)
+![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs%2015%20mins-blue?style=flat)
 
 ![Profile Views](http://img.shields.io/badge/Profile%20Views-1-blue?style=flat)
 
@@ -70,49 +70,49 @@ Sunday                   1673 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    4 hrs 14 mins       ██████████████████░░░░░░░   72.78 % 
-YAML                     32 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.32 % 
-Python                   23 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.63 % 
-Markdown                 20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.79 % 
-TOML                     15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.43 % 
+Other                    4 hrs 3 mins        ████████████░░░░░░░░░░░░░   47.74 % 
+Python                   1 hr 28 mins        ████░░░░░░░░░░░░░░░░░░░░░   17.37 % 
+Markdown                 52 mins             ███░░░░░░░░░░░░░░░░░░░░░░   10.26 % 
+YAML                     50 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.84 % 
+TOML                     47 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   09.37 % 
 
 🔥 Editors: 
-Word                     3 hrs 57 mins       █████████████████░░░░░░░░   67.90 % 
-VS Code                  1 hr 14 mins        █████░░░░░░░░░░░░░░░░░░░░   21.21 % 
-OpenCode                 22 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.32 % 
-Opencode Desktop         8 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.30 % 
-Opencode Cli             7 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.27 % 
+Word                     3 hrs 57 mins       ████████████░░░░░░░░░░░░░   46.56 % 
+VS Code                  2 hrs 55 mins       █████████░░░░░░░░░░░░░░░░   34.48 % 
+OpenCode                 43 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.55 % 
+Opencode Desktop         37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.32 % 
+Opencode Cli             15 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.09 % 
 
 💻 Operating System: 
-Windows                  5 hrs 49 mins       █████████████████████████   100.00 % 
+Windows                  8 hrs 30 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 45 mins (12.95%)
+⏱ AI Coding Time: 2 hrs 27 mins (28.97%)
 
-✍️ 148 lines written by AI, 372 lines written by hand (28.46% AI-written)
+✍️ 2,252 lines written by AI, 757 lines written by hand (74.84% AI-written)
 
-🔤 198,370 Input Tokens, 17,973 Output Tokens
+🔤 443,623 Input Tokens, 105,240 Output Tokens
 
-💵 $8.86 Estimated AI Cost This Week
+💵 $10.72 Estimated AI Cost This Week
 
-🧠 2 AI Sessions, 9 AI Prompts
+🧠 8 AI Sessions, 27 AI Prompts
 
-Opencode-Desktop         148 lines           █████████████░░░░░░░░░░░░   52.86 % 
-Opencode-Cli             132 lines           ████████████░░░░░░░░░░░░░   47.14 % 
+Opencode-Desktop         2,255 lines         ████████████████████████░   94.47 % 
+Opencode-Cli             132 lines           █░░░░░░░░░░░░░░░░░░░░░░░░   05.53 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🧑‍💻 Mostly Hands-On — 28.46% of written lines came from AI
-📝 Concise Prompter — average 48 characters per prompt
-🔁 Iterative Prompter — average 4 prompts per session
-🔍 Hands-On Reviewer — 75.33% of changed lines were hand-edited
+🤖 AI-Driven — 74.84% of written lines came from AI
+📝 Concise Prompter — average 208 characters per prompt
+🔁 Iterative Prompter — average 3 prompts per session
+🚀 High AI Trust — 28.5% of changed lines were hand-edited
 ```
 
 
- Last Updated on 18/12/2026 20:29:45 UTC
+ Last Updated on 19/12/2026 19:42:56 UTC
 <!--END_SECTION:waka-->
 </details>
 
