@@ -25,7 +25,7 @@
 <details><summary><h2>📊 My Dev Metrics</h2></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C313%20hrs%2017%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C313%20hrs%2035%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs%2026%20mins-blue?style=flat)
 
@@ -70,29 +70,29 @@ Sunday                   1673 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Other                    3 hrs 31 mins       ████████████░░░░░░░░░░░░░   47.13 % 
-Python                   1 hr 33 mins        █████░░░░░░░░░░░░░░░░░░░░   20.75 % 
-Markdown                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.32 % 
-TOML                     35 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.97 % 
-C#                       20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.52 % 
+Other                    3 hrs 31 mins       ███████████░░░░░░░░░░░░░░   45.33 % 
+Python                   1 hr 46 mins        ██████░░░░░░░░░░░░░░░░░░░   22.84 % 
+TOML                     39 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.43 % 
+Markdown                 37 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   08.09 % 
+C#                       20 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   04.34 % 
 
 🔥 Editors: 
-Word                     3 hrs 26 mins       ████████████░░░░░░░░░░░░░   46.10 % 
-VS Code                  2 hrs 45 mins       █████████░░░░░░░░░░░░░░░░   36.96 % 
-Opencode Desktop         31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   07.09 % 
-OpenCode                 24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.50 % 
-Opencode Cli             14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.20 % 
+Word                     3 hrs 26 mins       ███████████░░░░░░░░░░░░░░   44.34 % 
+VS Code                  3 hrs 3 mins        ██████████░░░░░░░░░░░░░░░   39.37 % 
+Opencode Desktop         31 mins             ██░░░░░░░░░░░░░░░░░░░░░░░   06.82 % 
+OpenCode                 24 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   05.29 % 
+Opencode Cli             14 mins             █░░░░░░░░░░░░░░░░░░░░░░░░   03.08 % 
 
 💻 Operating System: 
-Windows                  7 hrs 28 mins       █████████████████████████   100.00 % 
+Windows                  7 hrs 46 mins       █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 1 hr 53 mins (25.22%)
+⏱ AI Coding Time: 1 hr 53 mins (24.25%)
 
-✍️ 2,237 lines written by AI, 707 lines written by hand (75.99% AI-written)
+✍️ 2,237 lines written by AI, 753 lines written by hand (74.82% AI-written)
 
 🔤 400,515 Input Tokens, 99,130 Output Tokens
 
@@ -105,14 +105,14 @@ Opencode-Cli             132 lines           █░░░░░░░░░░�
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-🤖 AI-Driven — 75.99% of written lines came from AI
+🤖 AI-Driven — 74.82% of written lines came from AI
 📝 Concise Prompter — average 224 characters per prompt
 🔁 Iterative Prompter — average 3 prompts per session
-🚀 High AI Trust — 26.87% of changed lines were hand-edited
+🚀 High AI Trust — 28.14% of changed lines were hand-edited
 ```
 
 
- Last Updated on 22/12/2026 21:23:51 UTC
+ Last Updated on 23/12/2026 21:14:47 UTC
 <!--END_SECTION:waka-->
 </details>
 
