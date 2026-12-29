@@ -70,48 +70,46 @@ Sunday                   1741 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-Python                   49 mins             ████████████░░░░░░░░░░░░░   47.11 % 
-C#                       34 mins             ████████░░░░░░░░░░░░░░░░░   33.44 % 
-CSV                      7 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.87 % 
-Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.64 % 
-TOML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.56 % 
+Python                   38 mins             ████████████░░░░░░░░░░░░░   46.79 % 
+C#                       34 mins             ███████████░░░░░░░░░░░░░░   42.02 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   05.84 % 
+TOML                     3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.30 % 
+Markdown                 0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.52 % 
 
 🔥 Editors: 
-Visual Studio            55 mins             █████████████░░░░░░░░░░░░   53.31 % 
-VS Code                  33 mins             ████████░░░░░░░░░░░░░░░░░   31.83 % 
-OpenCode                 11 mins             ███░░░░░░░░░░░░░░░░░░░░░░   11.45 % 
-Opencode Desktop         2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   02.40 % 
-Opencode Cli             0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.90 % 
+Visual Studio            55 mins             █████████████████░░░░░░░░   67.00 % 
+VS Code                  21 mins             ██████░░░░░░░░░░░░░░░░░░░   25.34 % 
+OpenCode                 6 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   07.52 % 
+PowerPoint               0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.14 % 
 
 💻 Operating System: 
-Windows                  1 hr 44 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 23 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
 
 ```text
-⏱ AI Coding Time: 17 mins (16.46%)
+⏱ AI Coding Time: 6 mins (7.78%)
 
-✍️ 133 lines written by AI, 213 lines written by hand (38.44% AI-written)
+✍️ 0 lines written by AI, 210 lines written by hand (0.0% AI-written)
 
-🔤 223,982 Input Tokens, 18,112 Output Tokens
+🔤 31,832 Input Tokens, 441 Output Tokens
 
-💵 $0.94 Estimated AI Cost This Week
+💵 $0.07 Estimated AI Cost This Week
 
-🧠 3 AI Sessions, 7 AI Prompts
+🧠 1 AI Sessions, 1 AI Prompts
 
-Opencode-Desktop         133 lines           █████████████████████████   100.00 % 
 GPT                      0 lines             ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔎 AI Coding Insights:
-⚖️ Balanced with AI — 38.44% of written lines came from AI
-📝 Concise Prompter — average 37 characters per prompt
-🔁 Iterative Prompter — average 2 prompts per session
-🔍 Hands-On Reviewer — 66.58% of changed lines were hand-edited
+🧑‍💻 Mostly Hands-On — 0.0% of written lines came from AI
+📝 Concise Prompter — average 66 characters per prompt
+🎯 One-Shot Prompter — average 1 prompts per session
+🔍 Hands-On Reviewer — 100.0% of changed lines were hand-edited
 ```
 
 
- Last Updated on 29/12/2026 00:38:01 UTC
+ Last Updated on 29/12/2026 22:09:28 UTC
 <!--END_SECTION:waka-->
 </details>
 
