@@ -25,7 +25,7 @@
 <details><summary><h2>📊 My Dev Metrics</h2></summary>
 
 <!--START_SECTION:waka-->
-![Code Time](http://img.shields.io/badge/Code%20Time-2%2C314%20hrs%2045%20mins-blue?style=flat)
+![Code Time](http://img.shields.io/badge/Code%20Time-2%2C315%20hrs%2011%20mins-blue?style=flat)
 
 ![AI Code Time](http://img.shields.io/badge/AI%20Code%20Time-166%20hrs%2038%20mins-blue?style=flat)
 
@@ -70,18 +70,19 @@ Sunday                   1809 commits        ██░░░░░░░░░�
 🕑︎ Time Zone: Asia/Taipei
 
 💬 Programming Languages: 
-C#                       42 mins             ██████████████░░░░░░░░░░░   55.97 % 
-Python                   25 mins             ████████░░░░░░░░░░░░░░░░░   33.58 % 
-Other                    4 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   06.31 % 
-Binary                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.15 % 
+C#                       1 hr 5 mins         ████████████████░░░░░░░░░   64.66 % 
+Python                   27 mins             ███████░░░░░░░░░░░░░░░░░░   27.23 % 
+Other                    4 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   04.73 % 
+Binary                   3 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.39 % 
+XML                      0 secs              ░░░░░░░░░░░░░░░░░░░░░░░░░   00.00 % 
 
 🔥 Editors: 
-Visual Studio            1 hr                ████████████████████░░░░░   79.88 % 
-OpenCode                 12 mins             ████░░░░░░░░░░░░░░░░░░░░░   16.14 % 
-VS Code                  2 mins              █░░░░░░░░░░░░░░░░░░░░░░░░   03.97 % 
+Visual Studio            1 hr 20 mins        ████████████████████░░░░░   79.75 % 
+OpenCode                 12 mins             ███░░░░░░░░░░░░░░░░░░░░░░   12.03 % 
+VS Code                  8 mins              ██░░░░░░░░░░░░░░░░░░░░░░░   08.22 % 
 
 💻 Operating System: 
-Windows                  1 hr 15 mins        █████████████████████████   100.00 % 
+Windows                  1 hr 40 mins        █████████████████████████   100.00 % 
 ```
 
 🤖 **AI Coding This Week** 
@@ -91,7 +92,7 @@ No AI Coding Activity Tracked This Week
 ```
 
 
- Last Updated on 30/12/2026 22:00:26 UTC
+ Last Updated on 31/12/2026 21:51:27 UTC
 <!--END_SECTION:waka-->
 </details>
 
